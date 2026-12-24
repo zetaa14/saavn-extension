@@ -71,7 +71,7 @@
     "changelogen": "^0.6.1",
     "cspell": "8.18.1",
     "eslint": "^9.23.0",
-    "eslint-plugin-prettier": "^5.2.5",
+    "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.5.3",
     "simple-git-hooks": "^2.12.1",
     "tsc-alias": "^1.8.13",
